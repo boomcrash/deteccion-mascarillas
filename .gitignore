@@ -1,0 +1,10 @@
+
+# IDE y cache
+.idea/
+.vs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradle/
+.env
+
